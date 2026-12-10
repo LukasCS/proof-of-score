@@ -1,0 +1,91 @@
+{
+  "compiler": "0.9.0+commit.e1c1dafd.Emscripten.clang",
+  "evmVersion": "cancun",
+  "deployedBytes": 3528,
+  "deploy": 816064,
+  "newGame": [
+    68020,
+    50920,
+    50920,
+    50920,
+    50920,
+    50920,
+    50920,
+    50920,
+    50920,
+    50920,
+    50920,
+    50920
+  ],
+  "submit": [
+    {
+      "ticks": 1934,
+      "score": 84,
+      "gas": 2752895
+    },
+    {
+      "ticks": 1203,
+      "score": 70,
+      "gas": 1734302
+    },
+    {
+      "ticks": 2107,
+      "score": 110,
+      "gas": 2975125
+    },
+    {
+      "ticks": 1019,
+      "score": 67,
+      "gas": 1484485
+    },
+    {
+      "ticks": 1185,
+      "score": 71,
+      "gas": 1715832
+    },
+    {
+      "ticks": 1302,
+      "score": 71,
+      "gas": 1873777
+    },
+    {
+      "ticks": 1110,
+      "score": 65,
+      "gas": 1588512
+    },
+    {
+      "ticks": 844,
+      "score": 64,
+      "gas": 1233423
+    },
+    {
+      "ticks": 1329,
+      "score": 75,
+      "gas": 1952696
+    },
+    {
+      "ticks": 1695,
+      "score": 83,
+      "gas": 2467241
+    },
+    {
+      "ticks": 777,
+      "score": 48,
+      "gas": 1088357
+    },
+    {
+      "ticks": 1472,
+      "score": 73,
+      "gas": 2103160
+    }
+  ],
+  "maxTicksSubmit": {
+    "ticks": 4096,
+    "gas": 5561642
+  },
+  "maxTicksReplayCall": 5541872,
+  "fit": {
+    "gasPerTick": 1410,
+    "fixed": 36194
+  }
+}

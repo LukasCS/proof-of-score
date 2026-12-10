@@ -1,0 +1,112 @@
+{
+  "when": "2026-12-10T23:53:44.477Z",
+  "passed": 21,
+  "failed": 0,
+  "results": [
+    {
+      "name": "the server sends the page in docs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the server sends the game code in docs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the contract is deployed",
+      "ok": true,
+      "detail": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+    },
+    {
+      "name": "the chain answers on /rpc",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the page connects to the chain",
+      "ok": true,
+      "detail": "live, local chain"
+    },
+    {
+      "name": "the page lists four players",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the bot plays a game to the end in the page",
+      "ok": true,
+      "detail": "score 95 in 2147 ticks"
+    },
+    {
+      "name": "the page draws the board",
+      "ok": true,
+      "detail": "135133 rectangles"
+    },
+    {
+      "name": "claiming 5 more is refused by the contract",
+      "ok": true,
+      "detail": "Game 1: claimed 100, refused: WrongScore(100, 95)"
+    },
+    {
+      "name": "the send button still works after a refusal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the real score is accepted",
+      "ok": true,
+      "detail": "Game 1: score 95 in 2,147 ticks accepted, place 1. Gas 3,037,774."
+    },
+    {
+      "name": "the contract's table holds the bot's score",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the page's table shows it",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the buttons are off once a game is sent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "steering up with the arrow key runs into the wall",
+      "ok": true,
+      "detail": "10 ticks"
+    },
+    {
+      "name": "the keyboard game is on the contract's table second",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the server stops on SIGTERM",
+      "ok": true,
+      "detail": "exit 0"
+    },
+    {
+      "name": "the page plays the recording when there is no chain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the page's replay matches the contract for every recorded game",
+      "ok": true,
+      "detail": "12 of 12"
+    },
+    {
+      "name": "the recorded table and refusals are shown",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "watching a recorded game ends with the two scores matching",
+      "ok": true,
+      "detail": "Game 11: this page's replay gives 48. The contract's replay gave 48. They match."
+    }
+  ]
+}

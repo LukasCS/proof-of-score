@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proof of Score</title>
+<style>
+  :root { color-scheme: dark; --bg:#121418; --panel:#1b1e24; --line:#2b2f37; --text:#e7e7e7; --muted:#9ba1aa; --ok:#58c47a; --bad:#e2675f; --accent:#e6b450; }
+  body { margin:0; background:var(--bg); color:var(--text); font:14px/1.45 system-ui, sans-serif; }
+  main { max-width:1080px; margin:0 auto; padding:16px; display:grid; grid-template-columns:minmax(0,480px) 1fr; gap:18px; }
+  @media (max-width: 860px) { main { grid-template-columns:1fr; } }
+  h1 { font-size:20px; margin:0 0 4px; }
+  p.sub { margin:0 0 12px; color:var(--muted); }
+  #board { width:100%; aspect-ratio:1; background:#0b0d10; border:1px solid var(--line); display:block; }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:12px; margin-bottom:12px; }
+  .panel h2 { font-size:14px; margin:0 0 8px; color:var(--muted); font-weight:600; }
+  table { width:100%; border-collapse:collapse; }
+  th, td { text-align:left; padding:3px 4px; border-bottom:1px solid var(--line); }
+  td.n, th.n { text-align:right; font-variant-numeric:tabular-nums; }
+  button, select { background:#2d333d; color:var(--text); border:1px solid #444c58; border-radius:4px; padding:6px 10px; cursor:pointer; font:inherit; margin:2px 0; }
+  button:hover:not(:disabled) { background:#38404c; }
+  button:disabled { opacity:.45; cursor:default; }
+  #status { margin-top:8px; font-variant-numeric:tabular-nums; }
+  #log { list-style:none; margin:0; padding:0; max-height:260px; overflow:auto; }
+  #log li { padding:4px 0; border-bottom:1px solid var(--line); }
+  .ok { color:var(--ok); } .bad { color:var(--bad); }
+  .pad { display:grid; grid-template-columns:repeat(3, 44px); gap:4px; margin-top:8px; }
+  .pad button { padding:8px 0; }
+  code { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <section>
+    <h1>Proof of Score</h1>
+    <p class="sub">A high-score table kept by a Solidity contract on a local test chain. You get a seed from the contract and play. The contract then plays the whole game again from the seed and your moves, and only keeps the score its own replay gives.</p>
+    <canvas id="board" width="480" height="480" aria-label="Snake board"></canvas>
+    <div id="status">Loading</div>
+    <div class="pad" id="pad" hidden>
+      <span></span><button data-d="0" aria-label="Up">&#9650;</button><span></span>
+      <button data-d="3" aria-label="Left">&#9664;</button><button data-d="2" aria-label="Down">&#9660;</button><button data-d="1" aria-label="Right">&#9654;</button>
+    </div>
+  </section>
+  <section>
+    <div class="panel">
+      <div>Mode: <strong id="mode">starting</strong></div>
+      <div id="contract" style="color:var(--muted);font-size:12px;word-break:break-all"></div>
+    </div>
+    <div class="panel" id="live" hidden>
+      <h2>Play</h2>
+      <label>Player <select id="player"></select></label>
+      <div>
+        <button id="new">New game</button>
+        <button id="bot">Let the bot play</button>
+      </div>
+      <div>
+        <button id="send" disabled>Send score</button>
+        <button id="cheat" disabled>Claim 5 more</button>
+      </div>
+      <div style="color:var(--muted);font-size:12px;margin-top:4px">Arrow keys or WASD to steer. "Claim 5 more" sends the same moves with a higher score, so you can see the contract refuse it.</div>
+    </div>
+    <div class="panel" id="playback" hidden>
+      <h2>Recorded games</h2>
+      <div style="color:var(--muted);font-size:12px;margin-bottom:6px">These games were sent to the contract on a local chain. Pick one to watch this page replay it.</div>
+      <div id="games"></div>
+    </div>
+    <div class="panel">
+      <h2>High scores (from the contract)</h2>
+      <table>
+        <thead><tr><th class="n">#</th><th>Player</th><th class="n">Score</th><th class="n">Ticks</th><th class="n">Game</th></tr></thead>
+        <tbody id="table"><tr><td colspan="5" style="color:var(--muted)">none yet</td></tr></tbody>
+      </table>
+    </div>
+    <div class="panel">
+      <h2>What the contract said</h2>
+      <ul id="log"></ul>
+    </div>
+  </section>
+</main>
+<script src="game.js"></script>
+<script>
+(() => {
+  const G = window.SnakeGame;
+  const $ = id => document.getElementById(id);
+  const board = $("board"), ctx = board.getContext("2d");
+  const fmt = n => Number(n).toLocaleString("en-US");
+  const names = new Map();
+  const nameOf = a => names.get(String(a).toLowerCase()) || String(a).slice(0, 8);
+
+  function draw(g) {
+    if (!ctx || !g) return;
+    const c = board.width / G.SIZE;
+    ctx.fillStyle = "#0b0d10"; ctx.fillRect(0, 0, board.width, board.height);
+    ctx.fillStyle = "#e6b450";
+    ctx.fillRect((g.food % 16) * c + 4, Math.floor(g.food / 16) * c + 4, c - 8, c - 8);
+    g.body.forEach((cell, i) => {
+      ctx.fillStyle = i === g.body.length - 1 ? (g.over ? "#e2675f" : "#9be3a9") : "#58c47a";
+      ctx.fillRect((cell % 16) * c + 1, Math.floor(cell / 16) * c + 1, c - 2, c - 2);
+    });
+  }
+  function status(text) { $("status").textContent = text; }
+  function log(text, ok) {
+    const li = document.createElement("li");
+    li.textContent = text;
+    if (ok !== undefined) li.className = ok ? "ok" : "bad";
+    $("log").prepend(li);
+  }
+  function showTable(rows) {
+    const tb = $("table");
+    tb.textContent = "";
+    if (!rows.length) { tb.innerHTML = '<tr><td colspan="5" style="color:var(--muted)">none yet</td></tr>'; return; }
+    rows.forEach((r, i) => {
+      const tr = document.createElement("tr");
+      for (const [v, cls] of [[i + 1, "n"], [nameOf(r.player), ""], [fmt(r.score), "n"], [fmt(r.ticks), "n"], [String(r.gameId), "n"]]) {
+        const td = document.createElement("td"); td.textContent = v; if (cls) td.className = cls; tr.appendChild(td);
+      }
+      tb.appendChild(tr);
+    });
+  }
+
+  // ------------------------------------------------------------------ live
+  let provider, contract, game = null, dirs = [], queue = [], timer = null, current = null, busy = false;
+
+  function setButtons() {
+    const playing = !!timer;
+    $("new").disabled = $("bot").disabled = busy || playing;
+    const done = current && game && (game.over || dirs.length >= G.MAX_TICKS) && !current.sent;
+    $("send").disabled = $("cheat").disabled = busy || playing || !done;
+    $("player").disabled = busy || playing;
+  }
+
+  function explain(err) {
+    const r = err && err.revert;
+    if (r && r.name) return r.name + "(" + Array.from(r.args || []).map(String).join(", ") + ")";
+    const data = err && (err.data || (err.info && err.info.error && err.info.error.data));
+    if (typeof data === "string") { try { const e = contract.interface.parseError(data); return e.name + "(" + Array.from(e.args).map(String).join(", ") + ")"; } catch (_) {} }
+    return (err && (err.shortMessage || err.message)) || String(err);
+  }
+
+  async function signer() { return provider.getSigner(Number($("player").value)); }
+
+  async function refreshTable() {
+    const rows = await contract.leaderboard();
+    showTable(rows.map(r => ({ player: r.player, score: Number(r.score), ticks: Number(r.ticks), gameId: r.gameId })));
+  }
+
+  async function start(byBot) {
+    busy = true; setButtons();
+    try {
+      const s = await signer();
+      const rc = await (await contract.connect(s).newGame()).wait();
+      const ev = rc.logs.map(l => { try { return contract.interface.parseLog(l); } catch (_) { return null; } }).find(e => e && e.name === "GameStarted");
+      current = { id: ev.args.gameId, seed: ev.args.seed, player: await s.getAddress(), sent: false, byBot };
+      game = new G.Snake(current.seed); dirs = []; queue = [];
+      draw(game);
+      busy = false;
+      timer = setInterval(() => tickLive(byBot), byBot ? 20 : 120);
+      setButtons();
+    } catch (e) { busy = false; setButtons(); log("Could not start a game: " + explain(e), false); }
+  }
+
+  function tickLive(byBot) {
+    const d = byBot ? G.botMove(game) : (queue.length ? queue.shift() : game.heading);
+    dirs.push(d);
+    game.step(d);
+    draw(game);
+    status(`Game ${current.id}, seed 0x${BigInt(current.seed).toString(16)}, tick ${dirs.length}, score ${game.score}` + (game.over ? ", game over" : ""));
+    if (game.over || dirs.length >= G.MAX_TICKS) { clearInterval(timer); timer = null; setButtons(); }
+  }
+
+  async function send(extra) {
+    busy = true; setButtons();
+    const claim = game.score + extra;
+    try {
+      const s = await signer();
+      const rc = await (await contract.connect(s).submit(current.id, G.pack(dirs), dirs.length, claim)).wait();
+      const ev = rc.logs.map(l => { try { return contract.interface.parseLog(l); } catch (_) { return null; } }).find(e => e && e.name === "ScoreAccepted");
+      current.sent = true;
+      const rank = Number(ev.args.rank);
+      log(`Game ${current.id}: score ${claim} in ${fmt(dirs.length)} ticks accepted` + (rank ? `, place ${rank}` : ", not in the top 10") + `. Gas ${fmt(rc.gasUsed)}.`, true);
+      await refreshTable();
+    } catch (e) {
+      log(`Game ${current.id}: claimed ${claim}, refused: ${explain(e)}`, false);
+    }
+    busy = false; setButtons();
+  }
+
+  const keys = { ArrowUp: 0, ArrowRight: 1, ArrowDown: 2, ArrowLeft: 3, w: 0, d: 1, s: 2, a: 3, W: 0, D: 1, S: 2, A: 3 };
+  document.addEventListener("keydown", e => {
+    if (!timer || current.byBot || !(e.key in keys)) return;
+    e.preventDefault();
+    if (queue.length < 3) queue.push(keys[e.key]);
+  });
+  document.querySelectorAll("#pad button").forEach(b => b.addEventListener("click", () => {
+    if (timer && !current.byBot && queue.length < 3) queue.push(Number(b.dataset.d));
+  }));
+
+  async function startLive(dep) {
+    provider = new ethers.JsonRpcProvider(location.origin + "/rpc", dep.chainId, { staticNetwork: true, pollingInterval: 100, cacheTimeout: -1 });
+    contract = new ethers.Contract(dep.address, dep.abi, provider);
+    const accounts = await provider.send("eth_accounts", []);
+    accounts.forEach((a, i) => names.set(a.toLowerCase(), "Player " + i));
+    for (let i = 1; i < Math.min(5, accounts.length); i++) {
+      const o = document.createElement("option"); o.value = i; o.textContent = "Player " + i + " (" + accounts[i].slice(0, 8) + "...)"; $("player").appendChild(o);
+    }
+    $("mode").textContent = "live, local chain";
+    $("contract").textContent = "Contract " + dep.address + ", compiled with solc " + dep.compiler.split("+")[0];
+    $("live").hidden = false; $("pad").hidden = false;
+    $("new").addEventListener("click", () => start(false));
+    $("bot").addEventListener("click", () => start(true));
+    $("send").addEventListener("click", () => send(0));
+    $("cheat").addEventListener("click", () => send(5));
+    status("Press New game, or let the bot play.");
+    game = new G.Snake(1n); draw(game);
+    await refreshTable();
+    setButtons();
+  }
+
+  // ------------------------------------------------------------------ playback
+  let rec = null, watching = null;
+  function watch(i) {
+    const r = rec.games[i];
+    if (watching) clearInterval(watching);
+    const moves = G.unpack(G.fromHex(r.moves), r.ticks);
+    const g = new G.Snake(BigInt(r.seed));
+    let t = 0;
+    draw(g);
+    watching = setInterval(() => {
+      for (let k = 0; k < 2 && t < moves.length; k++) g.step(moves[t++]);
+      draw(g);
+      status(`Game ${r.gameId} (${nameOf(r.player)}), tick ${t} of ${r.ticks}, score ${g.score}`);
+      if (t >= moves.length) {
+        clearInterval(watching); watching = null;
+        const same = g.score === r.score;
+        status(`Game ${r.gameId}: this page's replay gives ${g.score}. The contract's replay gave ${r.score}.` + (same ? " They match." : " They DO NOT match."));
+      }
+    }, 30);
+    window.proofOfScore.watching = i;
+  }
+  /** Replays every recorded game in this page and compares with the contract's score. */
+  function verifyAll() {
+    return rec.games.map(r => {
+      const js = G.replay(BigInt(r.seed), G.fromHex(r.moves), r.ticks);
+      return { gameId: r.gameId, page: js.score, contract: r.score, match: js.score === r.score };
+    });
+  }
+  function startPlayback() {
+    fetch("recording.json").then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }).then(data => {
+      rec = data;
+      rec.accounts.forEach((a, i) => names.set(a.toLowerCase(), "Player " + i));
+      $("mode").textContent = "recording";
+      $("contract").textContent = `Recorded on a local chain. Contract compiled with solc ${rec.compiler.split("+")[0]}.`;
+      $("playback").hidden = false;
+      rec.games.forEach((r, i) => {
+        const b = document.createElement("button");
+        b.textContent = `Game ${r.gameId}: ${r.score}`;
+        b.addEventListener("click", () => watch(i));
+        $("games").appendChild(b); $("games").append(" ");
+      });
+      for (const e of rec.log.slice().reverse()) log(e.text, e.ok);
+      showTable(rec.leaderboard);
+      const best = rec.games.reduce((bi, r, i) => (r.score > rec.games[bi].score ? i : bi), 0);
+      watch(best);
+    }).catch(err => { $("mode").textContent = "no chain and no recording (" + err.message + ")"; status(""); });
+  }
+
+  window.proofOfScore = { verifyAll, watch, get recording() { return rec; }, get game() { return game; }, get dirs() { return dirs; } };
+
+  const forcePlay = new URLSearchParams(location.search).has("play");
+  if (forcePlay || !/^https?:$/.test(location.protocol)) { startPlayback(); return; }
+  fetch("deployment.json").then(r => { if (!r.ok) throw new Error(); return r.json(); }).then(dep => {
+    const s = document.createElement("script");
+    s.src = "vendor/ethers.umd.min.js";
+    s.onload = () => startLive(dep).catch(e => { $("mode").textContent = "live, but the chain did not answer"; log(explain(e), false); });
+    s.onerror = startPlayback;
+    document.head.appendChild(s);
+  }).catch(startPlayback);
+})();
+</script>
+</body>
+</html>

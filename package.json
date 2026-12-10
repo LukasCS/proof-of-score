@@ -1,0 +1,26 @@
+{
+  "name": "proof-of-score",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "High scores kept by a Solidity contract on a local chain. The contract replays every game before it accepts a score.",
+  "scripts": {
+    "build": "node scripts/compile.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test \"test/*.test.mjs\"",
+    "check": "node scripts/check.mjs",
+    "record": "node scripts/record.mjs"
+  },
+  "dependencies": {
+    "ethers": "6.17.0",
+    "hardhat": "2.30.0",
+    "solc": "0.9.0"
+  },
+  "devDependencies": {
+    "jsdom": "27.4.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
