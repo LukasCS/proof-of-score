@@ -19,64 +19,64 @@
   ],
   "submit": [
     {
-      "ticks": 1934,
-      "score": 84,
-      "gas": 2752895
+      "ticks": 956,
+      "score": 61,
+      "gas": 1433211
     },
     {
-      "ticks": 1203,
+      "ticks": 1404,
+      "score": 74,
+      "gas": 2013200
+    },
+    {
+      "ticks": 1582,
+      "score": 78,
+      "gas": 2266880
+    },
+    {
+      "ticks": 1404,
+      "score": 76,
+      "gas": 2030642
+    },
+    {
+      "ticks": 1256,
+      "score": 68,
+      "gas": 1800787
+    },
+    {
+      "ticks": 1079,
       "score": 70,
-      "gas": 1734302
+      "gas": 1570361
     },
     {
-      "ticks": 2107,
-      "score": 110,
-      "gas": 2975125
+      "ticks": 899,
+      "score": 62,
+      "gas": 1319394
     },
     {
-      "ticks": 1019,
-      "score": 67,
-      "gas": 1484485
+      "ticks": 1447,
+      "score": 76,
+      "gas": 2099930
     },
     {
-      "ticks": 1185,
-      "score": 71,
-      "gas": 1715832
-    },
-    {
-      "ticks": 1302,
-      "score": 71,
-      "gas": 1873777
-    },
-    {
-      "ticks": 1110,
-      "score": 65,
-      "gas": 1588512
-    },
-    {
-      "ticks": 844,
-      "score": 64,
-      "gas": 1233423
-    },
-    {
-      "ticks": 1329,
+      "ticks": 1413,
       "score": 75,
-      "gas": 1952696
+      "gas": 2058266
     },
     {
-      "ticks": 1695,
-      "score": 83,
-      "gas": 2467241
+      "ticks": 497,
+      "score": 42,
+      "gas": 762677
     },
     {
-      "ticks": 777,
-      "score": 48,
-      "gas": 1088357
+      "ticks": 1233,
+      "score": 66,
+      "gas": 1740333
     },
     {
-      "ticks": 1472,
+      "ticks": 1322,
       "score": 73,
-      "gas": 2103160
+      "gas": 1882199
     }
   ],
   "maxTicksSubmit": {
@@ -85,7 +85,7 @@
   },
   "maxTicksReplayCall": 5541872,
   "fit": {
-    "gasPerTick": 1410,
-    "fixed": 36194
+    "gasPerTick": 1384,
+    "fixed": 76563
   }
 }

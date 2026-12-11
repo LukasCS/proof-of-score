@@ -37,15 +37,17 @@ Then open http://127.0.0.1:8053/. Press "New game" and steer with the arrow keys
 
 ## Measured gas
 
-On the local Hardhat chain (Cancun rules), contract compiled with solc 0.9.0 through the IR pipeline with the optimizer on (200 runs). From `npm run record` (`results/gas.json`).
+On the local Hardhat chain (Cancun rules), contract compiled with solc 0.9.0 through the IR pipeline with the optimizer on (200 runs). From `npm run record` (`results/gas.json`), run on a laptop on 2026-12-11 with Node 22.24 in Docker.
 
 | What | Gas |
 |---|---:|
 | Deploy (3,528 bytes of code) | 816,064 |
 | `newGame()` | 50,920 (68,020 for the first game) |
-| `submit()` for 12 bot games of 777 to 2,107 ticks (scores 48 to 110) | 1,088,357 to 2,975,125 |
-| `submit()`, straight-line fit over those 12 games | about 1,410 per tick + 36,194 |
+| `submit()` for 12 bot games of 497 to 1,582 ticks (scores 42 to 78) | 762,677 to 2,266,880 |
+| `submit()`, straight-line fit over those 12 games | about 1,384 per tick + 76,563 |
 | `submit()` for the longest game allowed (4,096 ticks) | 5,561,642 |
+
+The seeds come from the chain (`block.prevrandao` and the last block hash), so every `npm run record` plays different games: the per-game figures change from run to run, the deploy, `newGame()` and 4,096-tick figures do not. The first recording, made on the build machine, had games of 777 to 2,107 ticks and about 1,410 gas per tick.
 
 Gas here is only a measure of work: nothing is paid on a local chain.
 
@@ -54,7 +56,11 @@ Gas here is only a measure of work: nothing is paid on a local chain.
 - `npm test` runs 20 tests (`node --test`): the game's rules; the page's game and the contract agree on 315 games; honest scores are accepted; wrong scores (higher and lower), another player's game, a second send, an unknown game, moves after death and wrong move counts are refused; every game gets its own seed; a 4,096-tick game is accepted; the table keeps the 10 best in the right order; every recorded game replays to the score the contract gave; the page in `docs/` is the page the server sends.
 - `npm run check` starts the server and drives the page without a browser (jsdom), making 21 checks: the bot plays a game in the page, "Claim 5 more" is refused with `WrongScore`, the real score is accepted and shows in the contract's table and the page's table, a game steered with the arrow key reaches the wall and is accepted, and the recorded page replays all 12 games to the contract's scores.
 
-The page has been checked in jsdom only, not in a real browser.
+- `python tools/see_it_run.py` (Docker, Playwright, Chrome): both of the above with Node 22 in Docker, then the page in real Chrome against the server in Docker: the bot plays a game, "Claim 5 more" is refused with `WrongScore`, the real score is accepted and shown, and a game steered with a real arrow key press is accepted. Then the recording page with no chain: 12 of 12 games replay to the contract's scores. 12 of 12 on 2026-12-11.
+
+Tested with Node 22 on Linux. Run directly on Windows with Node 26, `npm test` passed but `npm run check` failed 4 of 12 checks (the jsdom page did not reach the chain, and Windows has no SIGTERM); that was not looked into further.
+
+![The live page in Chrome after the bot's game: the refused claim and the accepted score](docs/live.png)
 
 ## Files
 

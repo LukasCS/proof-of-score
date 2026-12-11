@@ -1,5 +1,5 @@
 {
-  "when": "2026-12-10T23:53:44.477Z",
+  "when": "2026-12-11T13:56:00.930Z",
   "passed": 21,
   "failed": 0,
   "results": [
@@ -36,17 +36,17 @@
     {
       "name": "the bot plays a game to the end in the page",
       "ok": true,
-      "detail": "score 95 in 2147 ticks"
+      "detail": "score 68 in 1182 ticks"
     },
     {
       "name": "the page draws the board",
       "ok": true,
-      "detail": "135133 rectangles"
+      "detail": "53989 rectangles"
     },
     {
       "name": "claiming 5 more is refused by the contract",
       "ok": true,
-      "detail": "Game 1: claimed 100, refused: WrongScore(100, 95)"
+      "detail": "Game 1: claimed 73, refused: WrongScore(73, 68)"
     },
     {
       "name": "the send button still works after a refusal",
@@ -56,7 +56,7 @@
     {
       "name": "the real score is accepted",
       "ok": true,
-      "detail": "Game 1: score 95 in 2,147 ticks accepted, place 1. Gas 3,037,774."
+      "detail": "Game 1: score 68 in 1,182 ticks accepted, place 1. Gas 1,737,711."
     },
     {
       "name": "the contract's table holds the bot's score",
@@ -106,7 +106,7 @@
     {
       "name": "watching a recorded game ends with the two scores matching",
       "ok": true,
-      "detail": "Game 11: this page's replay gives 48. The contract's replay gave 48. They match."
+      "detail": "Game 10: this page's replay gives 42. The contract's replay gave 42. They match."
     }
   ]
 }

@@ -13,147 +13,147 @@
   {
    "gameId": 1,
    "player": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
-   "seed": "4674813316166901099",
-   "ticks": 1934,
-   "moves": "0xaa0e00ff5b5555a53a0000fcffafaa6a0000a5aaaa064005fcff005055a9aaeabfaa0300f05baaeafc0300005455a5beffafaa0e0000505555aaaaffeb56eaf00300500155aaba953afc00f1ea5b5a690510ff00ffeaabaafa5b0500545515fcff3f505515ffffafaa0300545555a9baeaffff3f00c09baa6a5555aa010000fc5395aaaaaafe00ff0f0000545555aaaaffff6f5555a5aa03b0aa03f0ff3f505555c5ffffffaaaf0655155055a9aa03c0aa3a00aceaf00f0054556a0000ab0eb0eaffabaa06505556aa3a00ab3ab0ff3f0000555595ff6f55a9c36aa9feff0300f000bfa5f340556995aaea00c0bf95aa5a91fe0f00fc40bcaaaaaa0e000000545555aaaa3afcff5b5569a53ab03a30aca633c0ff4055550500acaa03c0aa3a00acaaffbf6a505555a9ffffff033000acaaa66a555555a9c33aacc33aacc33aacc33a005455060000abaa0e00b0aaea0000abaa0e00f0a6aa5a5591aafff36f65550500000055a9aaaaaa030000c0aaaaaafaff03f00f00505555aaaaaa030000abaaaa030000abaaaa5605000040f1ffffafaaaafe560100005555aaaaaa030000abaaaa56000000c0ceffff5b4655b9aaaaaa030000b0aaaaaa030000b0aaaa3a0000405555e9ff5695aaaa3a0000abaafeff3f000000acaaaaaa0e000000acaaaaaa0a",
-   "score": 84,
+   "seed": "4362623203102117897",
+   "ticks": 956,
+   "moves": "0x55a53a0000c0ffffff96465555a9aaaafa000000f0ffff5655aaaaaa03c03f004055a9f3ff565555a5aaaaffffff0300545555a9aaffffef3f5415005055a9aaeaff030000405595aaaaaa0e00ffffff5655a96a0000c5efbf95aa1940a5eafffcff13c05395a5951a0000ff0354fcabeaff5655aaaa010000c0faffb09aaaaa6e01000055015455a9aaaaaa03c0ffffff035555005055a9aaaafaffff035455fcffab6a3e000000545555aaaafa6f550090aafaff0300c0ffaaaafa5b05000095aaaa060000c0ff3f555555aaaaaa1a0000a9aaeaffff000000fc5455f1ffbfaa0694aaaaea0000abaa0e00b0aaaa",
+   "score": 61,
    "rank": 1,
-   "gasUsed": 2752895,
-   "tx": "0xb1a7eaa0639077a4e1fb9c1f656a4e94ff55b70d9ee5506308a0f791f51dc5dd"
+   "gasUsed": 1433211,
+   "tx": "0xfa3b02b17e3039a48580caf94002a0fbfd03b5bd24e71bb14f6da54f2b1ffeb5"
   },
   {
    "gameId": 2,
    "player": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
-   "seed": "2458805952699390919",
-   "ticks": 1203,
-   "moves": "0xa9aa01000055a9aaeaffffbf55154095fa530000ffff5695aa6a00000050a9aaaafaffc0ffff00545555f9ffbf55551400acbefeff6faaaa0600405500f1aaffab5aaa06401500ffff535555aaeabfe50f1400f0fe0f5555aaaaeafc0300f10e4095aaaa5afa0c00ff56aa9a550000fcff53555555a9aaaa0300c0eac03f10afaaaaaa030000005555a9aaaaaa03acffffff030054555595aaefffef3f00545555a9c3eac0eac0aa55510000fcffff9baaaa5a55c50fc03f5555aaaabf55000000c0aafeff6f55a9c3ff035455fcffab6a55690500a4aaba05000050a9aaaafafff04001ffff5b55e5ab5a5a55f9ff0feb0000abaa0e0000505555fcffffaaaaea000000555555a9aaaaffff5655feff030040bcaaaa6a5555410000c0ffffbfea0f0055555595ffffffab0e00",
-   "score": 70,
-   "rank": 2,
-   "gasUsed": 1734302,
-   "tx": "0x6e80152b37e13c2d32d3226505e4d96017c24cc29bece0fe9da54f746ca6371b"
+   "seed": "10680953310877609761",
+   "ticks": 1404,
+   "moves": "0x0415b0aaffff03505595aaaa0195eac0f0ffff6f1905005095aaaaff56a5ea000ffcbf55e9ff035005405555aaaaaafaffff000000ff50555555aaaaaa0e00c0ffffffabaa1a0090aa0600505555a96a00c0ffff5baa6a5595ffff030003f04f5555a9aaaaaaffff000000405555aaaafe0354fcab6a550150aaaaffffff3f00000055555595aaaaaafaff000000f0ff4f5555a9aaaa6a0090aafaf3ff0f000000555555a9aaaaaaff0f000000fffc6f9555aaaaaa0e0000b0aaaaea000000505555aaaaaa03f0aaea3f000040a51a00b00eebb0aaaaaa1a400040aa050050a9aaaaaa0300b0aac30ffcff963f005555c5ffffafaa56a5064040550095aaaaaa3a000000acaaaa0303cfff5b95a9aafaff3f000000555555a5aaea00c0effe5baaea00f0bc59aa5a0155150000c0ffff6f5595a6a6ea0003c36a6aea3030c0aaa6a655010000ffffaaaaffbf5555a655a5b3b3b303b3a633b0ea00ab0eb0aa",
+   "score": 74,
+   "rank": 1,
+   "gasUsed": 2013200,
+   "tx": "0x16996376e7c43c2490c2bf987f6e86fb3db6e14defa711206d5a4e98b87cb544"
   },
   {
    "gameId": 3,
    "player": "0x90F79bf6EB2c4f870365E785982E1f101E93b906",
-   "seed": "2231770931058074005",
-   "ticks": 2107,
-   "moves": "0x6e55aa0600c0fe6feaff535515003050a5eaff5baa6a3eff0f000090aa0154aaaaaa6f0500c0aaeaff0f000055a5ea6f1500c05455a9aaaaceffffff0000405555a9aaaaaa0f00c0ff3f555519a4aaaaff56050000c0ff5ba9aa3a00c00f545519fcffbfff5b955695aac3ffff5b55955600c0eaffff0f40555555a9aafaffff5baa030f500055c5ffaffaaa0e0000555595aaffbf55550040aaaaaaffffbf555555000000f0abeaffff6faa6654a5060050014094aaaaaa3a000000abaaaaffff03fc03401594065555aaaaaa0eacfe0ffc0f003c4c5559a96a000055a9aaaaeaf0ffff035501c0c0aaa90e0cc0aa9aceae6a1550510500f03f55a5aaaaaabfff3f3f00000054955665aaaa3a0000b3a6aa6a050040aaaafa3f0000035465f0fffb3fc5af56a5aaea0000ff03ac6a95aaaa06150000005595aaaaaa3a000000acaaaaaa03c0aafaff0f003f05405555a93ac0aaaa3a0000acaaaa0300c0aaaafa6f555500500000ffff6f55e5ffaaaa3a0000acaaaab356055541010050fceac0ce3aacaaaa0300c0baa9aaa63300acaa66050440a5aa1a00003f55aa96a63a30aceaffff3300005055405595aaea00c03aacc36a95aaffff03b0aa5655eaf0ff03006faa6a55a51540050000ab03ab96aa03ac3a0000abaa6aea3000c0fb96ff56a56a5a015100a9ea5b3afbff3000ab6a3e00f003405555a5eabf550100ececececececacaa6aa5aa03b0aa0300",
-   "score": 110,
+   "seed": "4902559738818685447",
+   "ticks": 1582,
+   "moves": "0x4055a5aafaff0f40550110f0ffffff565556956a00f0ffabaaaaeaff0f40555555a5eaffffff030000545555a9aa0600c0ffff5655a9aa3af000c0aaff3f005555a96a0090aaaafaabfe000000ff3f555595aaaaea0300fcff9baa5a55010004c0ffabaafe5b5555a506000040a99baaaafe0300bcff6f55a53af0ff03505555aaaafeffbf555519010000f0afaafa6fa9c3030000555595aaaafebf55eaf00ff0bf55aa553a3b0ff00f5455550500acaa03c0aafaffff565555a5aa0ec0ffffff03405555a9014095aaaaaa3a000000acaaff00c0faff6f1955a95a950100ec0f55a9aaaafaffff000000559a0695aaaa0300acaa3aac3ac0ffbf55956a05550000f0afaaffff3f000055555595cecece9aaa030cacaaaaea030000f06faaaa966a150055a53abc690500ffffeac00f555515ffffffaa0f4055555505c0aa03ac3ac0aa03ac3ac0aa03acfa566a5555a9c3fffffb6f55545569a9c33ac0aa03ac3ac0aa03ab03ab033b004055a91a00005455a9aaaaaa03fc3f00005495aaaa0300acaa3a00c0aaaa030000",
+   "score": 78,
    "rank": 1,
-   "gasUsed": 2975125,
-   "tx": "0xd3d4b2ac07af39c18d2bca70fc01a66914be061e61100213b1f15ea4675d91c9"
+   "gasUsed": 2266880,
+   "tx": "0x1998f2016a3dd5f097226303a6e5cd0a300e4b33a5b5776ed38e15628af4067a"
   },
   {
    "gameId": 4,
    "player": "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65",
-   "seed": "7581178883239925465",
-   "ticks": 1019,
-   "moves": "0xaafeff0054a56a00405595aaaa0300f0efff505555aaaaffff030000505595aaaaaa3f0005c0ffffbfaaaafa560054fcfb0000505555a5aaaaaa0300fc3f5555aaaa0e00f0fcff5baaaa0154a901f03fc0af3a005455556a40aa3fb06a5500f0fbabaafaff0300405555a9aabe150090aaeaff006faa55150000acfeffff0455f1ffba5aa955a5aa01000000ffffebaaa5a66a000000a9aaaa55a5ffff03300000555595aaaa6a000000fcffffaf1a54a9aaea6fa5f30300b0aaaa0e00005450a5aaaa5595ffff00c0cf5aa90efc00406595aaaa0150a9eaff6f5515001000fcffbfaaaaaa565595ffff3f000000b0aaaaaa3a000000b0aaaaaa3a00000000",
-   "score": 67,
-   "rank": 4,
-   "gasUsed": 1484485,
-   "tx": "0xd86794c95d6dac860a1f2a72a3cc67b8de4e1a83b72ae09a10f1b9e9b2192b84"
+   "seed": "17716667661996770909",
+   "ticks": 1404,
+   "moves": "0x005055aaaaea00ffffff03005455a5aaffff0040555595aaaaea3f00541500fcafaaaaea030000fcff5baaaaaa060000545555a9aa0e00fcffff3f545555a9fafb5b450500a5aafaabfeff3f000055005055a9aace0ff0ff4f5555a5aafaffff4f5500f04f555595aaaaeaffff0300405515f03f55a5aafeff5b5555aa3ac0ffff5b55aaf3c30f005355aa01f0ff0f5455a5aaaaeaff0f0050153f305455a55aaaaa0300ff5bf90fb0aa55fe0f00405555aaaafe56a93ac03a3c0000fcfcff5695aa3a00bca9aaea1600050050956a00fcfffeabaabe696a1500050095560090aaaaaa3a00c0aaaa033b3cf0bfea0f000050555555a9aaaaaaf30cfb3f000054fcabaa03003f5555996a0054aaaaaafeffff0f50055000bfaafaafaa55555515000000ffac55aaaaea0000b0aaaa0e0000abaaaa55f9ff000000c0aaaaaaea000000c0aaaaaaea000000c0aaaaaaea000000c0aaaaaaea000000c0aaaaaaaa",
+   "score": 76,
+   "rank": 2,
+   "gasUsed": 2030642,
+   "tx": "0x5cd63fe55266938ec77abab99f16e3bcbdf283c59d84db7d8001c6f69aba0138"
   },
   {
    "gameId": 5,
    "player": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
-   "seed": "14029125306557403471",
-   "ticks": 1185,
-   "moves": "0x00fc5655aaea00ff00ab56aa1a00000ff1eaabfe5655a96a0001ebfaffff0054555595aaeaffff3f0000545595aaaaffbf5555000000ffff6f95aabf55a4ff0f00015495aaaaaa06000000acaaaafa6f5594feff03c03f00545555a5aaaaea3f4300c0c4abaaaafeff0000005455a5aaaaea00c0ea00003f545506ffffabaa951a54005440a9aaaaaa03fcff030054fcabaa6e56a9ffff000000405555a5ea9baaaa03f00f00c0aaaa5aa53af00f00005055559aaaaaaa030000abaa03f0ffff6f5555a56aa9010000c0ffffff5b555595aaaa0300acaa6a050000a4aaaafa3ff0eb5656f93f3f005595410000abaa0300abaa0e00b0aaeabf559591feff3f000055fcafaaaa56555501fc00c5af3a00f0ffafaaaa6a5555553a3b3b3b3b3b3b030000c0aaaaaa6a01",
-   "score": 71,
-   "rank": 3,
-   "gasUsed": 1715832,
-   "tx": "0x99a6d7f94a4440eb1f3d5e01307dea34d00f3ab626afecc18578ebd5037bf26e"
+   "seed": "15451245451882421857",
+   "ticks": 1256,
+   "moves": "0x00bf5595aa03ffab03400554aaaaffffab3a000040555515fcffbf55a95aaaaaff0340c5bfaaea000054951a004015ffebc3aaaa9b9acec000c04f5595aaaaff6f55550100f03f55a5aa1a0000ffffffaa1a005555aaaaaa3f0000f05beaf0405506ffbfea03505555a5aaaafffff35b565555aa03ffff3f0f5455551500c0aaeaffffff56555595ceffffff0350555505ffff4f555595aafef3ff6f3e0040555555a9aaea00c0ffaaaaff5be5ff004015ffabaa5a55410000fcff0e50555595aaaaaafac30000fcbf95ce0f545519fcffbfaaa5aa065455aaffff03000f00545555a9aaaa6a000000c0ffffffab1aa5ba5555a5eac0ffffbf5555955a0100c05301ac0eac0eac9a96aaea00c0aaaa0300c000acaaa9aa3a00c000c0aaaaa9aa03c00000acaaaaa93ac00000c0aaaaaaa9c3000000acaaaaaaf9",
+   "score": 68,
+   "rank": 4,
+   "gasUsed": 1800787,
+   "tx": "0xcea882e6bc2946d54c23ec379272b141ecfe2c8a3e22b1344da570fa501309ec"
   },
   {
    "gameId": 6,
    "player": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
-   "seed": "10137670301728379925",
-   "ticks": 1302,
-   "moves": "0xaafe0f00f05ba5aa3a00f054550500ffbf5555a5aafacfff0f004c5555a5aaaaaafeff030000f04f55aa1a5455aaaafeffff0f0000a4aa1a004055aaaa6a00000094aaaaaaff0f0000005595aaaaea00ffff5655aa15500100fbffffabaabfa506040054c1effb035555a9aeaa0ef0ff5b55aa15000000ffff535555aa0640aaaaff3f4015fcbfa96a55951a00ff1055aaaa6a000000c0ffffafaaaaaafe0300000095aaaaaa0e0000c0aaaaaa5a01000050a96f05005595aaaaaa3a0000c0aaff3fc0fa0fb0aa95aa019056550500fc4f55a9aaaaea3ffc0f3c3f030055555a54a9aaaa0e00acaaeaff000000b0aa03405555a9aaaaaa030000acaac3ff3f00ff56aa56a94655aa3fb03aac03c0aa3a00ac3a0054555505f0ffc0aa55a5b3b3b3b3ffab6a0055aafebf551500505505fcffbfff0350555555a9c33aacc33aacc33aac0eac0a",
-   "score": 71,
+   "seed": "1558560776250020769",
+   "ticks": 1079,
+   "moves": "0x951a000094aaffffff5ba93f50555555fcff00fcbf5555956a40aafaffffffa61a40010053aaaa014055a5aa6a0000c0abaaaaffffff5b5555050000f0afaaaa3ec0000055551aa4aa3f00ab6a95ff0300546a00ffabaaff03c4ab6a55a5a50600f0ff5b95ff9606a93f3c0f505555aaaaff5b550000f0ffeb5baaaaf90000abaa0e00005455aaaaea0300c0aaea00c0435555aaaac3afeacf00ff4015ffabaafa0000505565aa5aa5f30ff00fbfaa5a5555560000c0ffff5655a9aa3a00c0ff3f5055f1ffaf6ae53fac56a9651900101050a9aaaaeaffcff3c03f50550140a96aa9aa01000050a9aaaaeaff00bfa53ab03a000000b0aaaaaa3a000000b0aaaaaa3a000000b0aaaaaa3a00000000",
+   "score": 70,
    "rank": 4,
-   "gasUsed": 1873777,
-   "tx": "0x15eb1b782fc09d58e72db9afabab8d417a85a5c4f367c1d50ca0ec5d70602a3d"
+   "gasUsed": 1570361,
+   "tx": "0xd10acdee1cdfc02e3fe86dba7ebc554f11f80a8451aba109d2866b12b5cd39fc"
   },
   {
    "gameId": 7,
    "player": "0x90F79bf6EB2c4f870365E785982E1f101E93b906",
-   "seed": "1770755470986533105",
-   "ticks": 1110,
-   "moves": "0x95aa3aff0300004055a9aaaaea000000f0ffbf95ceabaa1a0095aa3a0000c04f5555a5aaaaffff3fac561500f0bf55aa015495aaaa0effc00300f0bf55aaaaaa5b00000050fcaaaaaa3f0040f14355aaaaea6f1500551500f0af0355a5aaaaaa0e00c0ff0f00abaa55a5a9010053aaaafeff0f0000505555feff56a5aaaa3a00cfff4f5555fcffbf3a0040555555f1ffffffabaa6a0100a4aaaa6f050000c00e55aaaaa9aaff3f000050aa060041aaaaa93ac0aa560000005055c5ffffff6f55a9aaaa6a0000500554a9aaaa3a0000c0aaaaaa03fcffffc00054556940a5aa3a00b0aa3ac0aa56050050aaaafaf33f000050c5ffaaaaaa566595ffb3b333000000acaaaaaa0e000000acaaaaaa0e000000acaaaaaa0a",
-   "score": 65,
-   "rank": 7,
-   "gasUsed": 1588512,
-   "tx": "0xb6be3a7183b38041c7d395e0dafa91c7a278395bd720051ef782671b87b66940"
+   "seed": "1496695718120280301",
+   "ticks": 899,
+   "moves": "0x004055aabaaaffff6f55950155fcfb00c0ff56aaaa03003f0f4055a9aaaa5b004055aaaa5b0004fcff0350fcaaea6f5555a5ffff5b55550000fcffff0fab55550554a93aff3fc0aa565501f0ffe6eb565540a9eaf0ff03f1fa6faa6a00555501c0ffff5be5ff00555595eafffaff5b950645aaffc3ff00545555953abcaafaf0ff56a5a5f3f03f0040555555aaaaeafc03fcff3a003c0154555595aaaaaafeff3f5000f0ff54550655e9bf5501fcfffeffab6a4054655955aaaa0300abaa0300abea00f03c5005f0ffff56a5aa96a5aa1500000050a9aaaaaa030000c0aaaaaa2a",
+   "score": 62,
+   "rank": 6,
+   "gasUsed": 1319394,
+   "tx": "0x89f1e2cf2af626d2b53edd6351f530292d7db76461c3a619ed2a88c0e9855108"
   },
   {
    "gameId": 8,
    "player": "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65",
-   "seed": "18120152653796362619",
-   "ticks": 844,
-   "moves": "0xaa6a0050eaff5b5595ff030000ff3f555556a5aaaaf3f0ffff003b005555a9aa6a0000fba6a6950600f0aaaefa3f00f053a56a004055aaaaffff56550500a4aa0100c0ffffff6f5595aa6a000040a9aaaafe030000fc6f95aafe5b555595aa3ac0c3ff3f004055c5ffbfbfa96aa90100f15355aaaa065095aaceff03fc0f005055aaa53af0fc96a5aaeaff030000545555a5aa3a00fcffffaa0e004f6500555595aaaafffffe005555c5ffffafaabf555455956a000000c0ffffff5b5595aaaabffe0f0f40551940a9aac33acc9ae6c3c0ea00",
-   "score": 64,
-   "rank": 8,
-   "gasUsed": 1233423,
-   "tx": "0x8b2a25f1103de8d73d0e01639a31ac0918d71d613e71bde86acecebdcb98e13b"
+   "seed": "9182931572434664903",
+   "ticks": 1447,
+   "moves": "0x55a5aafeffff0000005595aaaa1a0040c5af3e00fcff4f5595bfea6f556a650000f1ea035095aaaafeffff0f00005555f9ff5b5505a5aaaabffeff0000c4abaaaa0e0000405555a9fe6f550190aafeffc33f50555155aaaaeaffff0f00003c5555a5aaaafeff6f555501a9feffff030000545555a5aaaaeaff5615000000f0ffaaaafa0300c5afaa6a550400abfe0005fcafaaaabf5500a455000055aaaac3aaff6ff903bfa5564555060000f1aafaff0300505595cece9aaa030cac9a3aac5655aa3a00ff3f0000acaaaa5655aa03ab03ab03ab0303004055956a00fcffbfbe3e0055555595aaaaaafa3f000000bfa5aaaaff0300c03f55055555a9aaaaaa0300b0faff5695ff3f00c5afaa0e0000505555a9aaaafaffff0f3f000050a9aa6a5001005595aaaa3a0000acaaeaffffc30000546a015555a9aaaa3a0000f0bf55aaaaaaff0000c0c0aaa9aaea00000c00abaaa9aa0e000c00b0aaaaa9ea000c0000abaaaaa90e0c000000",
+   "score": 76,
+   "rank": 3,
+   "gasUsed": 2099930,
+   "tx": "0xeffdabdf4d33027ccfa3dd79657fa702ccb2e8f3f847fd63e4da440e4ed9938d"
   },
   {
    "gameId": 9,
    "player": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
-   "seed": "18381390046504506221",
-   "ticks": 1329,
-   "moves": "0x004055a5feffffff565555aa0e00c0afaaff5b95fa03004055a9aaaa3a00c03f005455a5aaaa9a0f000014fcaa5af90f00a55b90aaaafeffff40559506c00340a5aaaa030f00ff9baaaa3aac56540003acffff56a5eaff03004055a5aaaafe6f55010000c0ff5b95aa0ec0ff405595aaaaffc03ff16a955a5500c00f55a9aaaaab03fc00c000559591aaaaaa3af0c0ff0300fcbfaaaa010055aa6aaa060000501550a9aaaaaa030000abaaeaff3ff03f005555155001ebb00eabe90cb0aab36fa9ea1650153c95aafaffff5b55550500c0ffeaeb5b41a5feff30c0aaa655550100010095aaaaaafaffffff3000005555e95b0554aaaa3a0000abaa6a050000f03fb06abaaaaaff0f00000054a5aaaaaa030000b0aaaaaa0300abaa560510005405c0aa03ac3ac0aa03ac6aaa0e30c0aaa65aa9fe03f00040c03aaca6aa5aaa03ab03000003ac6aaaaa3a000000",
+   "seed": "363794103692581537",
+   "ticks": 1413,
+   "moves": "0x3055a5aaff0000fcf3bf555555a9aaff3fc0ff5b5555aaaa0300fcff0f00555595aaaa5aeaf0c0ff5495c1ffaffe6fa5065555150000c0ffff5baaaaaa0100005455aaaaaafeffff0f00106900bfaeaa6e0154a5065055aaeaffff3f000000545555a9aafeabfeff565551010100acaaee00f0ffbf5595aaf900fcff40bcaa55a9a5550000bcea0ff0535595aaaafa00fccfc0c343555555aaaaaafafcff5b55f9ff0f000000545555f9ff6f5595aaaaeac0ffff3f0040555595aa3a00acaa03c0aa6a650400c0ffff6f55aaaa5696cef30300f03f50f1afaaaa0150a5aa6a65000000ffef50505595aaaaaa3a0000c0aa3ac0bfaafa00f06fa5aa550040a9aefaffc06fa9555500011403fcbf0e5455c5ffffab5a41953aaca66e011140aaaafeffffff00000055555595ceaa0ec0aa5aa90eacaa3e000000acaaaaaa03000000abaaaaaa03000000abaaaaaa03000000abaaaaaa03000000abaaaaaa0300000000",
    "score": 75,
-   "rank": 3,
-   "gasUsed": 1952696,
-   "tx": "0xa22e4a06d790ff4cba87867faf2b2bd446f0148f6d1c06048589748f5617bea0"
+   "rank": 4,
+   "gasUsed": 2058266,
+   "tx": "0xdb0a0d27cb1f6be8762215403f0bdf69f053c155dce09057a6441e5b9d4ed249"
   },
   {
    "gameId": 10,
    "player": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
-   "seed": "7491570725685300421",
-   "ticks": 1695,
-   "moves": "0x0154c0ffaaeaff0350a5015455a9feffff3f555595aabe15c0faaafeff0f40555555a9ffffff000054551590aaaaaafaffff035501c0ff0050a56ea5eabf5591feff00f0545555f9ffbfaaaaff560500505555aaaa03b00ef00f4015ffff5455a5fa6f5500f0ffffaaaafa6f550000504555a9aaaafe0f00f0ff5355a5aa0600f0ffff6ae53f00545555a9aaaaaa3f000000ff3fac5655aaaaaa0100000055a93ac0aa96aaaa03003c00f06fa5f3c3ffabaaba555555690000fffc6f95953afcfc03555595aaea00c09baafaff03f0033f54551555a9aaaafeff3f003f6ba56a5555e5ffff3f003f4055a91a00005455a9aaaaaaff030000c0aaaafa0000c0ff6f55a9aaaa95060000a4aaaafac33f0000b003555555a9aafa0300acaa6aa93a3fc0ffff0000505555aaaa0e00b0aaea0000abaa0eacaabe154055015005c0ffffff56aa03abaaea0000b0aaaa5a0100055555f0ff4f5555aafaffffaaeaff561500505595aa3a00acaa03c0aa3a00acaa03c0aa3a000040bcaaaaff030040555555a5aaaaaa030000b0aaaaaa0300f0ffffabaa1a05005455aaaa0300abaa0300abaa0300abaa3f",
-   "score": 83,
-   "rank": 3,
-   "gasUsed": 2467241,
-   "tx": "0xcf7f8b8ac90454bd368c4262aec8a5db2a7706c36017117541ba86108fd6f3a6"
+   "seed": "13211183074849951621",
+   "ticks": 497,
+   "moves": "0x00a5fa03005595aaaaeaffffff0300505555c1c3ff5b55a5aaaaaa0115fc000050a9aa3afffc9655a6eaff0f0000005495aaea00f0ffffa6aa1a005469a5eaffff0f55554095aabe150090aaeaff0000004f15ffabaaaa6e0100505501b0eaffafeaafea6f15001500555500affefffaff00555595013b3b3b3b3b3b00",
+   "score": 42,
+   "rank": 10,
+   "gasUsed": 762677,
+   "tx": "0x1d7172d337dc28b5d223a5c4fa7a1d6ef2231a34a6af2ab05929ff2ed3ed9b3b"
   },
   {
    "gameId": 11,
    "player": "0x90F79bf6EB2c4f870365E785982E1f101E93b906",
-   "seed": "851761631018456335",
-   "ticks": 777,
-   "moves": "0xaafeff03005515c0ff5b951a550094aaaa060000a9faffafab6f0554540050aaaafeaa0e0000fc3f5555a9aafefffffe145055a5aafe0f004355a5aa1a0000f0ff4f5555aaaa6a010000fcabfeffbf5555551900c0ffffaf5695aafaffff5655551400f0aafeff0340555595aaaaaa03fc0fc4abea0040c5bfaaaae50f000000afaaaa0300005555a9aaaa6a50000000a9aaaaaac3fa03000000abaaaaaa03000000abaaaaaa03000000abaaaaaa03000000abaaaaaa03000000abaaaaaa0300000000",
-   "score": 48,
-   "rank": 0,
-   "gasUsed": 1088357,
-   "tx": "0x477b45e2ee3e46efc4105a65c61bef6333ebaef285d9c08633956c8d0bc18975"
+   "seed": "11224730455735969591",
+   "ticks": 1233,
+   "moves": "0x005015fbab6faaaa06004055aaeaff0fc00355a9eaff3f00005095aaea3f004095aaaaaabe155400fcff5455a9ffffff56555555eaffff0f00005055aaaaba55f9fff00f00fc5ba9aa559506000014bfaaaaffff43f1ab565555190000fcffff5695aa551a0040c0afefbfaaaafa3f0000005455aaeafe5611000055a5aaaafeff3f00005059a5aa01c494aaaafa030cf0a69a6a550000f0ffafaaea0300fc6f95aa6a150000f1ea005595aaaaeaffff03c00300545555a5aa6aaa0e30ffab0e0000b0aaaa0300405595aaff5b55a9fa03ecfc96e5cf030055053b3b3babaa6a591500f03f5505a9baa5aa3a00b0eaffcf00004055a5b3563a6b0500a9aaaaaa0300acaa3a00c00303ac6a6aa9aa03c0aa3a000003c0aa6aaaaa03000300acaa6aaa3a000300c0aaaa6aaa03030000acaaaa6a3a00",
+   "score": 66,
+   "rank": 8,
+   "gasUsed": 1740333,
+   "tx": "0xb33329326f279b75010c0bcf232a693a3ff572bc3de0736a45d51cdaf75109e1"
   },
   {
    "gameId": 12,
    "player": "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65",
-   "seed": "7214984000225212305",
-   "ticks": 1472,
-   "moves": "0x005595aaaaf3ffea4355a533c03f0000fc6f95aaaaaa550000c0ffff5b5555a901a9aaea030000c06fa95aaaaafe0000005055fcfffaff5b555595aaaafaff0f0000c0bf95aaaa0e00c0c3535595aa6aa9aa01000000ffffff56a5aaaa3a00bfa56a05a9ffc303005055555500a9aaaaaaffffff0f405555a51a00003f55aaaaea0f00c003c0ff6f55a96aa96ae5ffff6f5555150000afaafbffff00005455c5ffffabaaaa55555515000000acaaaaea00abfe5b55f9ff0f00fc03505555c5fffffffa966a9555650040a9aaaa03ab03f3ff0c0000555595aaaa3a00c0aaaaceffff3f00105455aafeff56555195faffff6f55555500c0affffbebaf565555653af3ffff3f00005555a9aa01000095aaaaeaffac5515e9fffffb3f00005405f03f55a5aaaa6a0000005495aaaaaafefff36fe53f0000005055aa0155a9aaaa0ec0aa5a01000040aaaaaaeaff000000eb0fc0aa5aa5aaea0000abaa0e00b0aaea000000c0aaaaaaea000000c0aaaaaaaa",
+   "seed": "15543807569648934431",
+   "ticks": 1322,
+   "moves": "0xc0ff3f55195095aaea3f004055c5ffffff5ba5aa1a000054553affff6f95aaaa6a00005455aaaaceffff405555050000ffffff565555a9aaea00f0ffbfaaea0000005455959aaa0ec0c0ffbfaafe5691aaba050000005455a9aaaa03ffffff4055014c55a59aaaeaffffff0f0055155055aa0ef0aaaaeaffff030000545555aaaaaa030000abaa030050a5aaaa1a000000ffaf6aa59aaa15000000f0ffafaa0655aa0190aaa5aa03b03af0000f40f13b6ba95aaaa55600000090aaaaaafa3ff000c0bfaafe0300405555aaaa5a3a0ff05baa65050000c0f3eaff5baa5aaae50fb0ea0000b0aa3a0000405555a9faff5baa6a650000a5aaeaffff000000545555a9ffafea00c0aaaa155401a9aa3a00ab0eff0f0000559506fcffafaafa030050555595aafeaaaafe0f004001ac0eb0aaaaaa0e000000acaaaaaa0e000000acaaaaaa0e000000acaaaaaa0a",
    "score": 73,
-   "rank": 5,
-   "gasUsed": 2103160,
-   "tx": "0x6ff2e574fbf80ba614554a4440ff5c69f28a612ee21c94381eaadd930162e5bb"
+   "rank": 6,
+   "gasUsed": 1882199,
+   "tx": "0xe45d688793c9883f573511e4d4872e5a0ae37fe9e08c82733f3e51508cd9d34c"
   }
  ],
  "log": [
   {
-   "text": "Game 1: score 84 in 1,934 ticks accepted, place 1. Gas 2,752,895.",
+   "text": "Game 1: score 61 in 956 ticks accepted, place 1. Gas 1,433,211.",
    "ok": true
   },
   {
-   "text": "Game 2: claimed 75 for a game that scored 70, refused: WrongScore",
+   "text": "Game 2: claimed 79 for a game that scored 74, refused: WrongScore",
    "ok": false
   },
   {
-   "text": "Game 2: score 70 in 1,203 ticks accepted, place 2. Gas 1,734,302.",
+   "text": "Game 2: score 74 in 1,404 ticks accepted, place 1. Gas 2,013,200.",
    "ok": true
   },
   {
@@ -161,7 +161,7 @@
    "ok": false
   },
   {
-   "text": "Game 3: score 110 in 2,107 ticks accepted, place 1. Gas 2,975,125.",
+   "text": "Game 3: score 78 in 1,582 ticks accepted, place 1. Gas 2,266,880.",
    "ok": true
   },
   {
@@ -169,11 +169,11 @@
    "ok": false
   },
   {
-   "text": "Game 4: score 67 in 1,019 ticks accepted, place 4. Gas 1,484,485.",
+   "text": "Game 4: score 76 in 1,404 ticks accepted, place 2. Gas 2,030,642.",
    "ok": true
   },
   {
-   "text": "Game 5: score 71 in 1,185 ticks accepted, place 3. Gas 1,715,832.",
+   "text": "Game 5: score 68 in 1,256 ticks accepted, place 4. Gas 1,800,787.",
    "ok": true
   },
   {
@@ -181,93 +181,93 @@
    "ok": false
   },
   {
-   "text": "Game 6: score 71 in 1,302 ticks accepted, place 4. Gas 1,873,777.",
+   "text": "Game 6: score 70 in 1,079 ticks accepted, place 4. Gas 1,570,361.",
    "ok": true
   },
   {
-   "text": "Game 7: score 65 in 1,110 ticks accepted, place 7. Gas 1,588,512.",
+   "text": "Game 7: score 62 in 899 ticks accepted, place 6. Gas 1,319,394.",
    "ok": true
   },
   {
-   "text": "Game 8: score 64 in 844 ticks accepted, place 8. Gas 1,233,423.",
+   "text": "Game 8: score 76 in 1,447 ticks accepted, place 3. Gas 2,099,930.",
    "ok": true
   },
   {
-   "text": "Game 9: score 75 in 1,329 ticks accepted, place 3. Gas 1,952,696.",
+   "text": "Game 9: score 75 in 1,413 ticks accepted, place 4. Gas 2,058,266.",
    "ok": true
   },
   {
-   "text": "Game 10: score 83 in 1,695 ticks accepted, place 3. Gas 2,467,241.",
+   "text": "Game 10: score 42 in 497 ticks accepted, place 10. Gas 762,677.",
    "ok": true
   },
   {
-   "text": "Game 11: score 48 in 777 ticks accepted, not in the top 10. Gas 1,088,357.",
+   "text": "Game 11: score 66 in 1,233 ticks accepted, place 8. Gas 1,740,333.",
    "ok": true
   },
   {
-   "text": "Game 12: score 73 in 1,472 ticks accepted, place 5. Gas 2,103,160.",
+   "text": "Game 12: score 73 in 1,322 ticks accepted, place 6. Gas 1,882,199.",
    "ok": true
   }
  ],
  "leaderboard": [
   {
    "player": "0x90F79bf6EB2c4f870365E785982E1f101E93b906",
-   "score": 110,
-   "ticks": 2107,
+   "score": 78,
+   "ticks": 1582,
    "gameId": 3
   },
   {
-   "player": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
-   "score": 84,
-   "ticks": 1934,
-   "gameId": 1
+   "player": "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65",
+   "score": 76,
+   "ticks": 1404,
+   "gameId": 4
   },
   {
-   "player": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
-   "score": 83,
-   "ticks": 1695,
-   "gameId": 10
+   "player": "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65",
+   "score": 76,
+   "ticks": 1447,
+   "gameId": 8
   },
   {
    "player": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
    "score": 75,
-   "ticks": 1329,
+   "ticks": 1413,
    "gameId": 9
   },
   {
-   "player": "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65",
-   "score": 73,
-   "ticks": 1472,
-   "gameId": 12
-  },
-  {
-   "player": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
-   "score": 71,
-   "ticks": 1185,
-   "gameId": 5
-  },
-  {
    "player": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
-   "score": 71,
-   "ticks": 1302,
-   "gameId": 6
-  },
-  {
-   "player": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
-   "score": 70,
-   "ticks": 1203,
+   "score": 74,
+   "ticks": 1404,
    "gameId": 2
   },
   {
    "player": "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65",
-   "score": 67,
-   "ticks": 1019,
-   "gameId": 4
+   "score": 73,
+   "ticks": 1322,
+   "gameId": 12
+  },
+  {
+   "player": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+   "score": 70,
+   "ticks": 1079,
+   "gameId": 6
+  },
+  {
+   "player": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+   "score": 68,
+   "ticks": 1256,
+   "gameId": 5
   },
   {
    "player": "0x90F79bf6EB2c4f870365E785982E1f101E93b906",
-   "score": 65,
-   "ticks": 1110,
+   "score": 66,
+   "ticks": 1233,
+   "gameId": 11
+  },
+  {
+   "player": "0x90F79bf6EB2c4f870365E785982E1f101E93b906",
+   "score": 62,
+   "ticks": 899,
    "gameId": 7
   }
  ]
